@@ -1,15 +1,14 @@
 {
   "ai": {
     "provider": "deepseek",
-    "model": "deepseek-v4-flash",
+    "model": "deepseek-flash",
     "base_url": "https://api.deepseek.com",
     "api_key_env": "DEEPSEEK_API_KEY",
     "temperature": 0.3,
     "max_tokens": 8192,
     "throttle_sec": 1,
     "languages": [
-      "zh",
-      "en"
+      "zh"
     ],
     "analysis_concurrency": 5,
     "enrichment_concurrency": 5
@@ -38,6 +37,7 @@
         "type": "user_events",
         "username": "karpathy",
         "enabled": true,
+        "category": "overseas-ai",
         "profile": "tech-news"
       },
       {
@@ -45,6 +45,7 @@
         "owner": "vllm-project",
         "repo": "vllm",
         "enabled": true,
+        "category": "overseas-ai",
         "profile": "tech-news"
       },
       {
@@ -52,6 +53,7 @@
         "owner": "sgl-project",
         "repo": "sglang",
         "enabled": true,
+        "category": "overseas-ai",
         "profile": "tech-news"
       },
       {
@@ -59,6 +61,15 @@
         "owner": "triton-lang",
         "repo": "triton",
         "enabled": true,
+        "category": "overseas-ai",
+        "profile": "tech-news"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "huggingface",
+        "repo": "transformers",
+        "enabled": true,
+        "category": "overseas-ai",
         "profile": "tech-news"
       }
     ],
@@ -66,60 +77,115 @@
       "enabled": true,
       "fetch_top_stories": 30,
       "min_score": 150,
+      "category": "overseas-ai",
       "profile": "tech-news"
     },
     "rss": [
       {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml",
+        "enabled": true,
+        "category": "overseas-ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/feed.xml",
+        "enabled": true,
+        "category": "overseas-ai",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
         "name": "Simon Willison",
         "url": "https://simonwillison.net/atom/everything/",
         "enabled": true,
-        "category": "ai-tools",
+        "category": "overseas-ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Google DeepMind News",
+        "url": "https://deepmind.google/blog/rss.xml",
+        "enabled": true,
+        "category": "overseas-ai",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/technology/ai/rss/",
+        "enabled": true,
+        "category": "overseas-ai",
         "profile": "tech-news"
       },
       {
         "name": "vLLM Blog",
         "url": "https://vllm.ai/blog/rss.xml",
         "enabled": true,
-        "category": "llm-inference",
+        "category": "overseas-ai",
         "profile": "tech-blog",
         "content_extractor": "trafilatura"
-      },
-      {
-        "name": "Sean Goedecke",
-        "url": "https://www.seangoedecke.com/rss.xml",
-        "enabled": true,
-        "category": "software-engineering",
-        "profile": "tech-blog",
-        "content_extractor": "trafilatura"
-      },
-      {
-        "name": "CNBC Finance",
-        "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
-        "enabled": true,
-        "category": "finance",
-        "profile": "finance-news",
-        "content_extractor": "trafilatura"
-      },
-      {
-        "name": "GitHub Trending - Daily",
-        "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
-        "enabled": true,
-        "category": "github-trending",
-        "profile": "tech-news"
       },
       {
         "name": "Semianalysis",
         "url": "https://newsletter.semianalysis.com/feed",
         "enabled": true,
-        "category": "semiconductors",
+        "category": "overseas-ai",
         "profile": "tech-news"
       },
       {
-        "name": "LWN.net",
-        "url": "https://lwn.net/headlines/full_text?key=${LWN_KEY}",
+        "name": "GitHub Trending - Daily",
+        "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
         "enabled": true,
-        "category": "linux-kernel",
+        "category": "overseas-ai",
         "profile": "tech-news"
+      },
+      {
+        "name": "量子位",
+        "url": "https://www.qbitai.com/feed",
+        "enabled": true,
+        "category": "domestic-ai",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "新智元",
+        "url": "https://www.aiera.com.cn/feed",
+        "enabled": true,
+        "category": "domestic-ai",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "36氪",
+        "url": "https://www.36kr.com/feed",
+        "enabled": true,
+        "category": "domestic-tech",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "虎嗅",
+        "url": "https://rss.huxiu.com/",
+        "enabled": true,
+        "category": "domestic-tech",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "爱范儿",
+        "url": "https://www.ifanr.com/feed",
+        "enabled": true,
+        "category": "domestic-tech",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "阮一峰的网络日志",
+        "url": "https://www.ruanyifeng.com/blog/atom.xml",
+        "enabled": true,
+        "category": "domestic-tech",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
       }
     ],
     "reddit": {
@@ -132,6 +198,7 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 60,
+          "category": "overseas-ai",
           "profile": "tech-news"
         },
         {
@@ -141,6 +208,7 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 60,
+          "category": "overseas-ai",
           "profile": "tech-news"
         }
       ],
@@ -154,6 +222,7 @@
           "channel": "zaihuapd",
           "enabled": true,
           "fetch_limit": 20,
+          "category": "domestic-ai",
           "profile": ["tech-news", "finance-news"]
         }
       ]
@@ -163,15 +232,26 @@
     "time_window_hours": 24
   },
   "digest": {
-    "max_items": null,
+    "max_items": 24,
     "profile_order": [
       "tech-news",
       "tech-blog",
       "finance-news"
     ],
-    "category_groups": {},
+    "category_groups": {
+      "overseas-ai": {
+        "name": "海外 AI",
+        "limit": 12,
+        "categories": ["overseas-ai"]
+      },
+      "domestic": {
+        "name": "国内前沿科技 / AI",
+        "limit": 12,
+        "categories": ["domestic-ai", "domestic-tech"]
+      }
+    },
     "default_group": "other",
-    "default_group_limit": null
+    "default_group_limit": 3
   },
   "webhook": {
     "enabled": true,
