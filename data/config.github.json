@@ -144,48 +144,42 @@
         "url": "https://www.qbitai.com/feed",
         "enabled": true,
         "category": "domestic-ai",
-        "profile": "tech-news",
-        "content_extractor": "trafilatura"
+        "profile": "tech-news"
       },
       {
         "name": "新智元",
         "url": "https://www.aiera.com.cn/feed",
         "enabled": true,
         "category": "domestic-ai",
-        "profile": "tech-news",
-        "content_extractor": "trafilatura"
+        "profile": "tech-news"
       },
       {
         "name": "36氪",
         "url": "https://www.36kr.com/feed",
         "enabled": true,
         "category": "domestic-tech",
-        "profile": "tech-news",
-        "content_extractor": "trafilatura"
+        "profile": "tech-news"
       },
       {
         "name": "虎嗅",
         "url": "https://rss.huxiu.com/",
         "enabled": true,
         "category": "domestic-tech",
-        "profile": "tech-news",
-        "content_extractor": "trafilatura"
+        "profile": "tech-news"
       },
       {
         "name": "爱范儿",
         "url": "https://www.ifanr.com/feed",
         "enabled": true,
         "category": "domestic-tech",
-        "profile": "tech-news",
-        "content_extractor": "trafilatura"
+        "profile": "tech-news"
       },
       {
         "name": "阮一峰的网络日志",
         "url": "https://www.ruanyifeng.com/blog/atom.xml",
         "enabled": true,
         "category": "domestic-tech",
-        "profile": "tech-blog",
-        "content_extractor": "trafilatura"
+        "profile": "tech-blog"
       }
     ],
     "reddit": {
